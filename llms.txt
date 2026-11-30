@@ -28,4 +28,4 @@
 
 - [Source code on GitHub](https://github.com/cracky777/openreport): AGPL-3.0, Docker image on GHCR
 - [Try the editor](https://demo.openreport.io): public demo, no sign-up
-- [Hosted app](https://app.openreport.io): free tier, hosted in France
+- [Hosted app](https://app.openreport.io): AI assistant included, 14-day free trial, hosted in France

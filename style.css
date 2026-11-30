@@ -384,6 +384,7 @@ g.sc-pop { animation-delay: 1.05s; }
 .plan-featured { background: var(--bg-deep); border-color: var(--night-border); }
 .plan-featured h3, .plan-featured .plan-price, .plan-featured li { color: #fff; }
 .plan-featured .plan-note, .plan-featured .plan-price span { color: var(--night-faint); }
+.plans-credits { font-size: 14px; color: var(--text-soft); margin-top: 20px; text-align: center; }
 
 /* ----------------- Get Started ----------------- */
 .get-started { background: var(--wash-1); }
@@ -408,35 +409,6 @@ g.sc-pop { animation-delay: 1.05s; }
 .footer-links a { display: block; color: var(--text-soft); text-decoration: none; font-size: 13px; padding: 4px 0; }
 .footer-links a:hover { color: var(--text); }
 .footer-bottom { padding-top: 24px; border-top: 1px solid var(--border); }
-
-/* ----------------- Waitlist modal ----------------- */
-.wl-overlay {
-  position: fixed; inset: 0; background: rgba(0,0,0,0.4);
-  display: none; align-items: center; justify-content: center; z-index: 1000; padding: 16px;
-}
-.wl-overlay.open { display: flex; }
-.wl-modal {
-  position: relative; width: 100%; max-width: 420px;
-  background: var(--bg); border: 1px solid var(--border-strong); border-radius: 16px;
-  padding: 32px 28px 28px; box-shadow: var(--shadow-lg);
-}
-.wl-close {
-  position: absolute; top: 10px; right: 14px; background: transparent; border: none;
-  font-size: 22px; line-height: 1; color: var(--text-faint); cursor: pointer; padding: 4px 8px;
-}
-.wl-close:hover { color: var(--text); }
-.wl-modal h3 { font-size: 22px; font-weight: 500; color: var(--text); margin-bottom: 6px; padding-right: 24px; }
-.wl-sub { font-size: 15px; color: var(--text-soft); margin-bottom: 18px; }
-#wl-email {
-  width: 100%; padding: 8px 12px; font: inherit; font-size: 15px;
-  border: 1px solid var(--border-strong); border-radius: 6px;
-  background: var(--bg); color: var(--text); outline: none; margin-bottom: 12px;
-}
-#wl-email:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-.wl-submit { width: 100%; }
-.wl-msg { margin-top: 12px; font-size: 13px; min-height: 18px; color: var(--text-soft); }
-.wl-msg-ok    { color: var(--success); }
-.wl-msg-error { color: #e2005a; }
 
 /* ----------------- Responsive ----------------- */
 @media (max-width: 1200px) {
