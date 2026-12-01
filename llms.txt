@@ -14,6 +14,7 @@
 - [AI data analysis](https://openreport.io/ai-data-analysis/): ask your data in plain words, get the answer with its chart
 - [AI report generator](https://openreport.io/ai-report-generator/): describe the report, the AI builds its pages and design
 - [Self-hosted AI analytics](https://openreport.io/self-hosted-ai-analytics/): local models, data-sharing levels, open source
+- [Open source reporting tools compared](https://openreport.io/open-source-reporting-tools/): Open Report, Metabase, Superset, Redash, JasperReports, Eclipse BIRT
 - [Open source AI ad-hoc analysis tools compared](https://openreport.io/open-source-ai-ad-hoc-analysis-tools/): Open Report, Metabase, Superset, Wren AI, Vanna
 
 ## Comparisons

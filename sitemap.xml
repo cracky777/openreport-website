@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://openreport.io/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://openreport.io/open-source-reporting-tools/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://openreport.io/ai-data-analysis/</loc>
@@ -32,7 +38,7 @@
   </url>
   <url>
     <loc>https://openreport.io/alternatives/looker-studio/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
